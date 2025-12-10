@@ -1,0 +1,7 @@
+{
+  "name": "NebulaTouch",
+  "description": "A real-time interactive 3D particle system visualizing Saturn. Use hand gestures (Open/Close) via your camera to control the particles and reveal warm, AI-generated cosmic wisdom.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
